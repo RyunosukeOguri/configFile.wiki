@@ -1,0 +1,42 @@
+
+### brew
+
+#### search
+```
+$ brew search tig
+```
+
+#### install
+
+単発インストール
+```
+$ brew install tig
+```
+
+Brewfileの項目を一括インストール
+```
+$ cd myconfig/configFile
+$ brew bundle
+```
+
+#### create
+```
+$ brew brewdle dump
+```
+
+#### clean
+```
+$ brew brewdle cleanup
+```
+
+### cask
+
+#### search
+```
+$ brew cask search 'awscli'
+```
+
+#### list
+```
+$ brew cask list
+```
