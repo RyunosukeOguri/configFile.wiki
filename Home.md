@@ -1,3 +1,12 @@
+### GET STARTED
+
+## Main
+
+## Wiki
+```
+$ git clone https://github.com/RyunosukeOguri/configFile.wiki.git
+```
+
 
 ### brew
 
