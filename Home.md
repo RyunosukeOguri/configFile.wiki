@@ -1,8 +1,11 @@
-### GET STARTED
+# GET STARTED
 
-## Main
+### Mainリポジトリクローン
+```
+$ git clone git@github.com:RyunosukeOguri/configFile.git
+```
 
-## Wiki
+### Wikiリポジトリクローン
 ```
 $ git clone https://github.com/RyunosukeOguri/configFile.wiki.git
 ```
