@@ -1,17 +1,24 @@
 # GET STARTED
 
-### Mainリポジトリクローン
+#### インストール
+
+```
+$ brew tap Homebrew/bundle
+$ brew bundle
+```
+
+#### Mainリポジトリクローン
 ```
 $ git clone git@github.com:RyunosukeOguri/configFile.git
 ```
 
-### Wikiリポジトリクローン
+#### Wikiリポジトリクローン
 ```
 $ git clone https://github.com/RyunosukeOguri/configFile.wiki.git
 ```
 
 
-### brew
+# brew
 
 #### search
 ```
@@ -41,7 +48,7 @@ $ brew brewdle dump
 $ brew brewdle cleanup
 ```
 
-### cask
+# brew cask
 
 #### search
 ```
