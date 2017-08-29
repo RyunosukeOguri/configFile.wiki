@@ -7,6 +7,14 @@ $ brew tap Homebrew/bundle
 $ brew bundle
 ```
 
+#### bundle できない場合
+
+```
+$ brew update --force
+$ brew doctor
+$ brew bundle
+```
+
 #### Mainリポジトリクローン
 ```
 $ git clone git@github.com:RyunosukeOguri/configFile.git
